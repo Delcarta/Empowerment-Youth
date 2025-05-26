@@ -20,7 +20,6 @@ const AboutUs = () => {
         <AboutOne gridClass={"lg:grid-cols-2"} isAboutpage={true} />
         <Pricing />
         <Testimonial />
-        <NewsletterTwo />
       </main>
       <ScrollRestoration/>
     </>

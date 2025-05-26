@@ -1,6 +1,6 @@
 import SectionName from '@/components/ui/sectionName'
 import Title from '@/components/ui/title'
-import { bolgData } from '@/lib/fackdata/blogData'
+import { bolgData } from '@/lib/data/blogData'
 import React from 'react'
 import CardOne from './cardOne'
 import CardVertical from './cardVertical'
@@ -14,7 +14,7 @@ const BlogsOne = () => {
                         <div className="flex justify-between items-center lg:pb-15 pb-10">
                             <div className="lg:max-w-[630px]">
                                 <SectionName>Latest Blog And News</SectionName>
-                                <Title size={"3.5xl"}>Wonderworks Child Development Center Discovery Kids Preschool</Title>
+                                <Title size={"3.5xl"}>Information on How to Refine an Inquiring mind.</Title>
                             </div>
                         </div>
                         <div className="grid lg:grid-cols-2 grid-cols-1 gap-7.5">

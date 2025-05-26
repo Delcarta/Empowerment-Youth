@@ -1,8 +1,8 @@
 import React from 'react'
 import { Button } from '@/components/ui/button'
-import boy_img_1 from "@/assets/images/banner/boy_img_1.png"
-import boy_img_2 from "@/assets/images/banner/boy_img_2.png"
-import painting from "@/assets/images/banner/painting.png"
+import littleGirl from "@/assets/images/banner/littlegirl.png"
+import girlsWorking from "@/assets/images/banner/girlsWorking.png"
+import painting from "@/assets/images/banner/boyandtherainbow.png"
 import left_circle_1 from "@/assets/images/banner/left-circle-1.png"
 import left_circle_2 from "@/assets/images/banner/left-circle-2.png"
 import right_circle from "@/assets/images/banner/right-circle.png"
@@ -34,18 +34,18 @@ const HeroOne = () => {
             </Button>
           </div>
         </div>
-        <div className="absolute left-2.5 lg:top-0 top-10 lg:max-w-full max-w-[200px] sm:block hidden animate-up-down">
-          <img src={boy_img_1} alt="banner-img-1" />
+        <div className="absolute left-2.5 lg:top-0 top-10 lg:block hidden hidden animate-up-down">
+          <img className="max-w-[225px]" src={littleGirl} alt="banner-img-1" />
           <span className="absolute -left-2.5 top-[9px] border-2 border-primary rounded-[125px] w-full h-full"></span>
         </div>
 
-        <div className="absolute right-0 bottom-0 pb-[71px] lg:block hidden animate-up-down">
-          <img src={boy_img_2} alt="banner-img-2" />
+        <div className="absolute right-0 bottom-0 top-10 pb-[71px] lg:block hidden animate-up-down">
+          <img className="max-h-[300px]" src={girlsWorking} alt="banner-img-2" />
           <span className="absolute -left-2.5 top-[9px] border-2 border-secondary rounded-[125px] max-h-[369px] w-full h-full"></span>
         </div>
 
         <div className="lg:pt-[72px]">
-          <img src={painting} alt="painting" />
+          <img className="" src={painting} alt="painting" />
         </div>
       </div>
       {/* <!-- circle shap --> */}

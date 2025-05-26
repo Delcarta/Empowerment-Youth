@@ -9,8 +9,13 @@ import scissors from "@/assets/images/shapes/scissors.svg"
 import ScrollUp from './scrollUp'
 import Input from '@/components/ui/input'
 import SlideUp from '@/lib/animations/slideUp'
+import {addresses, phones} from "@/components/constants/constants.js";
+import {emails} from "@/components/constants/constants.js";
 
 const FooterTwo = () => {
+    const rAddress = addresses.find(address => address.key === "Rockaway");
+    const contactEmail = emails.find(email => email.key === "GeneralContact");
+    const phoneNumber = phones.find(phone => phone.key === "GeneralPhoneNum");
     return (
         <footer className="pt-20 bg-[#0A6375] relative">
             <div className="container">
@@ -19,7 +24,7 @@ const FooterTwo = () => {
                     <SlideUp delay={2}>
                         <Logo className="text-cream-foreground" />
                         <div className="mt-10">
-                            <p className=" text-cream-foreground opacity-80">Yes, there are many notable ma corporate the a  od businesses Informati worldwide</p>
+                            <p className=" text-cream-foreground opacity-80">Together We Grow, Together We Lead.</p>
                             <SocalIcons prentClass={"gap-5 lg:pt-7.5 pt-5"} className={"w-9 h-9 bg-[#FFFFFF1A] border-none hover:bg-green"} />
                         </div>
                     </SlideUp>
@@ -46,13 +51,18 @@ const FooterTwo = () => {
 
                         <ul className="flex flex-col lg:gap-[15px] gap-2.5 lg:pt-7.5 pt-5">
                             <li className="text-cream-foreground flex gap-4">
-                                <FaLocationDot className='mt-1.5' /> <span className="max-w-[168px]">1179 KFC Road, Lisbon, Portugal</span>
+                                <FaLocationDot className='mt-1.5' /> <span className="max-w-[168px]">{
+                                rAddress.addressLine1 + ", " +
+                                rAddress.city + ", " +
+                                rAddress.state + ", " +
+                                rAddress.zip
+                            }</span>
                             </li>
                             <li className="text-cream-foreground flex gap-4">
-                                <FaEnvelope className='mt-1.5' /> <Link to="#">sakib23@gmail.com</Link>
+                                <FaEnvelope className='mt-1.5' /> <Link to="#">{contactEmail.email}</Link>
                             </li>
                             <li className="text-cream-foreground flex gap-4">
-                                <FaPhone className='mt-1.5' /> <Link to="#">012547892354</Link>
+                                <FaPhone className='mt-1.5' /> <Link to="#">{phoneNumber.phone}</Link>
                             </li>
                         </ul>
                     </SlideUp>

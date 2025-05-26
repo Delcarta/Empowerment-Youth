@@ -2,7 +2,7 @@ import React from 'react'
 import { Swiper, SwiperSlide } from 'swiper/react'
 import SectionName from '../ui/sectionName'
 import Title from '../ui/title'
-import { testimonialData } from '@/lib/fackdata/testimonialData'
+import { testimonialData } from '@/lib/data/testimonialData'
 import quotation from "@/assets/images/testimonial/quotation.png"
 import Rating from '../ui/rating'
 
@@ -13,9 +13,9 @@ const Testimonial = () => {
                 <div className="flex lg:flex-row flex-col justify-between lg:items-center gap-4 lg:pb-15 pb-10">
                     <div className="lg:max-w-[410px]">
                         <SectionName>Clients Testimonial</SectionName>
-                        <Title size={"3.5xl"}>Unlocking the Power of  Wonderworks Child</Title>
+                        <Title size={"3.5xl"}>Check Out What Others Have To Say About Us</Title>
                     </div>
-                    <p className="lg:max-w-[410px]">Use receiving accounts a number a currencies and get paid like a local Use receivin accounts a number paid the most beautiful think</p>
+                    <p className="lg:max-w-[410px]">See How We’re Making a Difference, One Student at a Time.</p>
                 </div>
                 <div className="relative w-full h-full after:absolute after:left-0 after:top-0 after:lg:max-w-[calc(100%-410px)] after:md:max-w-[calc(100%-310px)] after:max-w-[calc(100%-100px)] after:w-full after:h-full after:bg-testimonial-banner after:bg-cover after:bg-no-repeat after:z-[-1]">
                     <div className="py-10">

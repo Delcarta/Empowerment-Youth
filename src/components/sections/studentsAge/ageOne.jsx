@@ -18,9 +18,10 @@ const AgeOne = () => {
                         <div>
                             <div className="lg:max-w-[460px]">
                                 <SectionName>Student knowledge</SectionName>
-                                <Title size={"3.5xl"}>Knowledge for All learn design Excellence for Everyone</Title>
+                                <Title size={"3.5xl"}>Knowledge and Excellence for All</Title>
                             </div>
-                            <SectionDescription className={'pt-5 pb-7.5'}>Lorem ipsum dolor sit amet consectetur adipiscing elit platea  the osr of a proin mollis pretium facilisi in, ligula volutpat </SectionDescription>
+                            <SectionDescription className={'pt-5 pb-7.5'}>Inclusive Learning that Inspires Achievement and Growth
+                                Our program ensures that every student, regardless of background or ability, has access to the tools, support, and encouragement they need to thrive. By fostering a welcoming and stimulating environment, we help ignite a passion for learning that lasts a lifetime.</SectionDescription>
                             <Button asChild variant="pill">
                                 <Link to={"/about-us"}>Learn More</Link>
                             </Button>

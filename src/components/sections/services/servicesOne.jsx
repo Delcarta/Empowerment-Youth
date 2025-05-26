@@ -10,7 +10,7 @@ import ServiceCardOne from './serviceCardOne'
 import man_img from "@/assets/images/shapes/man.png"
 import { Button } from '@/components/ui/button'
 import { FaArrowRight } from 'react-icons/fa6'
-import { servicesDataOne } from '@/lib/fackdata/servicesDataOne';
+import { servicesDataOne } from '@/lib/data/servicesDataOne';
 import SectionDescription from '@/components/ui/sectionDescription';
 
 const ServicesOne = () => {
@@ -25,10 +25,11 @@ const ServicesOne = () => {
                     <div className="flex lg:flex-row flex-col justify-between lg:items-center">
                         <div className="flex-shrink-0 flex-grow-0 basis-auto lg:w-[30%]">
                             <SectionName>Latest Service</SectionName>
-                            <Title size={"3.5xl"}>Building a Str Foundation for Success</Title>
+                            <Title size={"3.5xl"}>Building a Strong Foundation for Success</Title>
                         </div>
                         <div className="flex-shrink-0 flex-grow-0 basis-auto lg:w-[50%]">
-                            <SectionDescription>Lorem ipsum dolor sit amet consectetur adipiscing elit platea pharetra, nostra mattis hendrerit proin mollis pretium facilisi in, ligula volutpat </SectionDescription>
+                            <SectionDescription>Fostering Academic Achievement and Personal Development
+                                Our after-school program goes beyond homework help—we focus on nurturing the whole child. Through engaging activities, mentorship, and skill-building opportunities, we support both academic success and the development of essential life skills like communication, resilience, and teamwork. This balanced approach ensures that every child is prepared not just for school, but for life.</SectionDescription>
                         </div>
 
                     </div>

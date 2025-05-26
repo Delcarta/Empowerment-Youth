@@ -6,7 +6,7 @@ export const bolgData = [
     {
         id:1,
         thumb:blog_1,
-        title:"Empowering Children Through Education the a Igniting",
+        title:"Empowering Children Through Education",
         blog_desc:"",
         date:"October 19, 2023",
         author:"admin"
@@ -14,7 +14,7 @@ export const bolgData = [
     {
         id:2,
         thumb:blog_2,
-        title:"Joyful Journeys Childcare and EducationIgniting Curiosity",
+        title:"Joyful Journeys - Childcare and Education. Igniting Curiosity",
         blog_desc:"",
         date:"October 20, 2023",
         author:"admin"
@@ -22,7 +22,7 @@ export const bolgData = [
     {
         id:3,
         thumb:blog_3,
-        title:"Empowering Children Through Education the a Igniting",
+        title:"The Wonder of Imagination",
         blog_desc:"",
         date:"October 21, 2023",
         author:"admin"

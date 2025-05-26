@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { FaPlus, FaXmark } from "react-icons/fa6";
 import logo from "@/assets/images/logo.png"
-import { menuList } from '@/lib/fackdata/menuList'
+import { menuList } from '@/lib/data/menuList'
 import ExtraInfo from './extraInfo';
 
 const MobileMenu = ({ isMobleMenuActive, setIsMobleMenuActive }) => {

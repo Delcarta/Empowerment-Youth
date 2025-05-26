@@ -15,7 +15,6 @@ const Services = () => {
       <main>
         <PageTitle pageName={"Services"} breadcrumbCurrent={"Services"} />
         <ServicesTwo />
-        <NewsletterTwo />
       </main>
       <ScrollRestoration/>
     </>

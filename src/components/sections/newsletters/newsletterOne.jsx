@@ -1,5 +1,4 @@
-import React from 'react'
-import sutdent_img from "@/assets/images/newsletter/student.png"
+import sutdent_img from "@/assets/images/newsletter/connected-trans.png"
 import { Button } from '@/components/ui/button'
 import { FaArrowRight } from "react-icons/fa6";
 import Input from '@/components/ui/input';
@@ -18,8 +17,8 @@ const NewsletterOne = () => {
                             </div>
                         </div>
                         <div className="lg:max-w-[530px] order-0 lg:order-1">
-                            <SectionName className={'text-muted-foreground'}>Get Connected</SectionName>
-                            <Title size={"3.5xl"}>Education That Sparks Imaginat Nurturing Curiosity Inspire</Title>
+                            <SectionName className={'text-muted-foreground'}>Join Our Mailing List</SectionName>
+                            <Title size={"3.5xl"}>Education That Sparks Imagination, Nurtures Curiosity, and Inspires</Title>
                             <div className="relative lg:mt-10 mt-5">
                                 <Input type={"email"} placeholder="Enter Your Email" />
                                 <Button className="absolute right-[10px] top-1/2 -translate-y-1/2 text-cream-foreground">Submit  <FaArrowRight /></Button>

@@ -1,4 +1,4 @@
-import { servicesDataTwo } from '@/lib/fackdata/servicesDataTwo'
+import { servicesDataTwo } from '@/lib/data/servicesDataTwo'
 import React from 'react'
 import ServiceCardTwo from './serviceCardTwo'
 

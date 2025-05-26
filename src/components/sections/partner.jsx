@@ -2,7 +2,7 @@ import React from 'react'
 import { Swiper, SwiperSlide } from 'swiper/react'
 import { Autoplay } from 'swiper/modules';
 
-import { partnerData } from '@/lib/fackdata/partnerData'
+import { partnerData } from '@/lib/data/partnerData'
 
 const Partner = () => {
     return (

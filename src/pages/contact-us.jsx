@@ -19,7 +19,6 @@ const ContactUs = () => {
         <ContactAddress />
         <GoogleMap />
         <ContactForm />
-        <NewsletterTwo />
       </main>
       <ScrollRestoration/>
     </>

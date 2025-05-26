@@ -1,4 +1,4 @@
-import { pricingData } from '@/lib/fackdata/pricingData'
+import { pricingData } from '@/lib/data/pricingData'
 import React from 'react'
 import { FaAnglesRight, FaXmark } from 'react-icons/fa6'
 import { Link } from 'react-router-dom'

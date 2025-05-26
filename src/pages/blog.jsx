@@ -5,7 +5,7 @@ import CardThree from '@/components/sections/blogs/cardThree'
 import PageTitle from '@/components/sections/pageTitle'
 import Sidebar from '@/components/sections/sidebar/sidebar'
 import Pagination from '@/components/ui/pagination'
-import { blogDataThree } from '@/lib/fackdata/blogDataThree'
+import { blogDataThree } from '@/lib/data/blogDataThree'
 import NewsletterTwo from '@/components/sections/newsletters/newsletterTwo'
 
 const Blog = () => {

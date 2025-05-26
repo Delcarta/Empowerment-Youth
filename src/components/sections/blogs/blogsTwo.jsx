@@ -2,7 +2,7 @@ import React from 'react'
 import SectionName from '@/components/ui/sectionName'
 import Title from '@/components/ui/title'
 import CardTwo from './cardTwo'
-import { blogDataTwo } from '@/lib/fackdata/bolgDataTwo'
+import { blogDataTwo } from '@/lib/data/bolgDataTwo'
 
 const BlogsTwo = () => {
     return (

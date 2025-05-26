@@ -1,7 +1,6 @@
-import React from 'react'
 import { Link } from 'react-router-dom'
 import Title from '@/components/ui/title'
-import about_img_1 from "@/assets/images/about/about-1.png"
+import about_img_1 from "@/assets/images/about/studentsInFrontOfChalkboard.png"
 import icreement from "@/assets/images/about/icreement.png"
 import shap_1 from "@/assets/images/about/shap-1.png"
 import customer from "@/assets/images/about/customer.png"
@@ -12,7 +11,7 @@ import SlideUp from '@/lib/animations/slideUp'
 import SectionDescription from '@/components/ui/sectionDescription'
 
 const AboutOne = ({ gridClass, isAboutpage }) => {
-    // 'gridClass' and 'isAboutpage' props come frome about-us and home-1 page
+    // 'gridClass' and 'isAboutpage' props come from about-us and home-1 page
     return (
         <section className="lg:pt-15 pt-10 lg:pb-15 pb-10">
             <div className="container">
@@ -54,10 +53,9 @@ const AboutOne = ({ gridClass, isAboutpage }) => {
                     {/* <!-- right side start --> */}
                     <div className={`${isAboutpage ? "" : "lg:max-w-[439px]"} pt-7.5`}>
                         <SectionName>About Us</SectionName>
-                        <Title size={"3.5xl"} className={"pb-5"}>Unlocking Potential, One Child at a just Time in school</Title>
-                        <SectionDescription>Lorem ipsum dolor sit amet consectetur. Amet lectus mi ultricies dictum facilisis sem. Imperdiet
-                            massa turpis sit proin metus volutpat loren ipsum Lorem ipsum dolor sit amet consectetur. Amet
-                            lectus mi ultricies dictum</SectionDescription>
+                        <Title size={"3.5xl"} className={"pb-5"}>Unlocking Potential, One Child at a Time</Title>
+                        <SectionDescription>Empowering Young Minds Through After-School Enrichment and Mentorship
+                            Our program provides students with the academic support, creative outlets, and positive role models they need to thrive. By fostering curiosity and confidence, we help children discover their strengths and prepare for a successful future both in school and beyond.</SectionDescription>
                         <div className='lg:mt-10 mt-7'>
                             <Button asChild variant="outline">
                                 <Link to="/about-us">Get a quote</Link>

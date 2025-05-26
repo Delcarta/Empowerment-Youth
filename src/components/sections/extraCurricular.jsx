@@ -2,7 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import { FaArrowRight } from 'react-icons/fa6'
 import jr from "@/assets/images/shapes/class-j.png"
-import { extraCurricularData } from '@/lib/fackdata/extraCurricularData'
+import { extraCurricularData } from '@/lib/data/extraCurricularData'
 import RingBell from '@/assets/icons/ring-bell'
 import CapDoll from '@/assets/icons/cap-doll'
 import Doll from '@/assets/icons/doll'

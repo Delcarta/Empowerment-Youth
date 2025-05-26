@@ -1,7 +1,4 @@
-import React from 'react'
-import contact_2 from "@/assets/images/contact/contact-2.png"
-import contact_1 from "@/assets/images/contact/contact-1.png"
-import winner from "@/assets/images/contact/winner.svg"
+import contact_1 from "@/assets/images/contact/kidsReaching.jpg"
 import Input from '../ui/input'
 import { FaEnvelope, FaLocationDot, FaPaperPlane, FaPhone } from 'react-icons/fa6'
 import { Button } from '../ui/button'
@@ -14,25 +11,11 @@ const ContactForm = () => {
             <div className="container">
                 <div className="max-w-[546px] mx-auto text-center">
                     <SectionName>Contact</SectionName>
-                    <Title size={"3.5xl"}>Unlock your potential with education</Title>
+                    <Title size={"3.5xl"}>Potential is unlocked with education</Title>
                 </div>
                 <div className="mt-15">
                     <div className="grid lg:grid-cols-2 grid-cols-1 items-center gap-7.5">
                         <div className="relative">
-                            <div className="absolute top-1/2 -translate-y-1/2 h-full flex flex-col justify-between">
-                                <div className="mt-[68px] sm:w-full w-40 animate-up-down">
-                                    <img src={contact_2} alt="two-girls-img" />
-                                </div>
-                                <div className="bg-primary px-5 py-[18px] rounded-[10px] flex items-center gap-5 mb-7.5 animate-left-right">
-                                    <div>
-                                        <img src={winner} alt="img" />
-                                    </div>
-                                    <div>
-                                        <h4 className="text-[28px] font-bold text-cream-foreground leading-[148%] font-nunito">2k+</h4>
-                                        <h6 className="text-xl font-bold text-cream-foreground mt-[5px] leading-[130%]">Project Completed</h6>
-                                    </div>
-                                </div>
-                            </div>
                             <div className="flex lg:justify-end justify-center">
                                 <img src={contact_1} alt="img" />
                             </div>

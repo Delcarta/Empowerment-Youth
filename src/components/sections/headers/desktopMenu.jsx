@@ -1,7 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 import { FaAngleDown } from "react-icons/fa6";
-import { menuList } from '@/lib/fackdata/menuList'
+import { menuList } from '@/lib/data/menuList'
 
 const DesktopMenu = () => {
     return (

@@ -4,7 +4,7 @@ import service_details_2 from "@/assets/images/services/service-details-2.png"
 import service_details_3 from "@/assets/images/services/service-details-3.png"
 import service_details_4 from "@/assets/images/services/service-details-4.png"
 import service_details_5 from "@/assets/images/services/service-details-5.png"
-import { servicesDataTwo } from '@/lib/fackdata/servicesDataTwo'
+import { servicesDataTwo } from '@/lib/data/servicesDataTwo'
 import { FaAngleRight, FaAnglesRight } from 'react-icons/fa6'
 import Toys from '@/assets/icons/toys'
 import Feeder from '@/assets/icons/feeder'

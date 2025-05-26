@@ -4,7 +4,7 @@ import Title from '../ui/title'
 
 import ServiceCardTwo from './services/serviceCardTwo'
 import pencil_rocket from "@/assets/images/shapes/pencil-rocket.png"
-import { servicesDataTwo } from '@/lib/fackdata/servicesDataTwo'
+import { servicesDataTwo } from '@/lib/data/servicesDataTwo'
 
 const Programs = () => {
   return (
@@ -12,7 +12,7 @@ const Programs = () => {
     <div className="container">
         <div className="text-center flex flex-col items-center">
             <SectionName className={"text-green-foreground"}>Educational Programs</SectionName>
-            <Title size={"3.5xl"} className={"lg:max-w-[630px]"}>Strong Foundation for Success For Nurturing Curiosityl</Title>
+            <Title size={"3.5xl"} className={"lg:max-w-[630px]"}>Strong Foundation for Success by Nurturing Curiosity</Title>
         </div>
         <div className="lg:pl-11">
             <div className="grid md:grid-cols-2 grid-cols-1 gap-y-7.5 lg:gap-x-[74px] gap-x-5 lg:pt-15 pt-10">

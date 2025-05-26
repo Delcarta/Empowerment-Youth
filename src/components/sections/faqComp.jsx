@@ -1,5 +1,4 @@
-import React from 'react'
-import faq_banner from "@/assets/images/faq/banner-1.png"
+import faq_banner from "@/assets/images/faq/empower.jpg"
 import SectionName from '../ui/sectionName'
 import Title from '../ui/title'
 import {
@@ -8,7 +7,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion"
-import { faqData } from '@/lib/fackdata/faqData'
+import { faqData } from '@/lib/data/faqData'
 
 
 const FaqComp = () => {
@@ -17,12 +16,12 @@ const FaqComp = () => {
       <div className="container">
         <div className="grid lg:grid-cols-2 grid-cols-1 items-center gap-7.5">
           <div className="max-w-[528px] lg:max-w-full mx-auto">
-            <img src={faq_banner} alt="child with laptop" />
+            <img src={faq_banner} alt="father and son" />
           </div>
           <div>
             <div className="lg:max-w-[520px] pb-10">
               <SectionName>Some Faq</SectionName>
-              <Title size={"3.5xl"}>Empowering Children Through Education Playful Mind</Title>
+              <Title size={"3.5xl"}>Empowering Children Through Education</Title>
             </div>
             <Accordion type="single" defaultValue="one" collapsible>
               {

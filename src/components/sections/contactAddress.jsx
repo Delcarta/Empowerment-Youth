@@ -1,8 +1,12 @@
 import SlideUp from '@/lib/animations/slideUp'
-import React from 'react'
 import { FaEnvelope, FaLocationDot, FaPhone } from 'react-icons/fa6'
+import {addresses, emails, phones} from "@/components/constants/constants.js";
 
 const ContactAddress = () => {
+    const rAddress = addresses.find(address => address.key === "Rockaway");
+    const contactEmail = emails.find(email => email.key === "GeneralContact");
+    const phoneNumber = phones.find(phone => phone.key === "GeneralPhoneNum");
+
     return (
         <div className="lg:pb-15 lg:pt-15 pb-10 pt-10">
             <div className="container">
@@ -13,7 +17,12 @@ const ContactAddress = () => {
                                 <span className="text-cream-foreground text-[28px]"><FaLocationDot /> </span>
                             </div>
                             <h5 className="font-bold text-xl mt-5 pb-2.5">Location</h5>
-                            <p>120os road no12.Mirpur,Bangladesh</p>
+                            <p>{
+                                rAddress.addressLine1 + ", " +
+                                rAddress.city + ", " +
+                                rAddress.state + ", " +
+                                rAddress.zip
+                            }</p>
                         </div>
                     </SlideUp>
 
@@ -23,7 +32,7 @@ const ContactAddress = () => {
                                 <span className="text-cream-foreground text-[28px]"><FaEnvelope /> </span>
                             </div>
                             <h5 className="font-bold text-xl mt-5 pb-2.5">Mail</h5>
-                            <p><a href="">nafiz123@gmail.com</a>- <a href="">fahad 1234@gmail.com</a></p>
+                            <p><a href="">{contactEmail.email}</a></p>
                         </div>
                     </SlideUp>
 
@@ -33,7 +42,7 @@ const ContactAddress = () => {
                                 <span className="text-cream-foreground text-[28px]"><FaPhone /> </span>
                             </div>
                             <h5 className="font-bold text-xl mt-5 pb-2.5">Contact</h5>
-                            <p><a href="">013254974147</a>,<a href="">01258369741</a> </p>
+                            <p><a href="">{phoneNumber.phone}</a> </p>
                         </div>
                     </SlideUp>
 
